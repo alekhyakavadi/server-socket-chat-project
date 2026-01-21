@@ -1,4 +1,4 @@
-package jspiders;
+package qspiders;
 
 import java.io.BufferedReader;
 import java.io.DataInputStream;
